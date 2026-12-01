@@ -1,0 +1,5 @@
+tensorflow>=2.15
+pandas>=2.0
+numpy
+scikit-learn
+matplotlib
